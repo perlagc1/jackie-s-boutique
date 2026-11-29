@@ -1016,6 +1016,367 @@ if (descripcionPalomaAzulMezclilla) {
   }
 }
 
+// Translation for Paloma Oscura
+const descripcionPalomaOscura = document.querySelector(
+    ".descripcion-paloma-oscura"
+);
+
+if (descripcionPalomaOscura) {
+    if (idioma === "en") {
+        descripcionPalomaOscura.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a dark shade with floral embossing, " +
+            "gold-tone hardware, and an elegant handcrafted design.";
+    } else {
+        descripcionPalomaOscura.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono oscuro con grabado floral, " +
+            "herrajes dorados y un elegante diseño artesanal.";
+    }
+}
+
+// Translation for Carteron Dafne Gris
+const descripcionDafneGris = document.querySelector(
+    ".descripcion-dafne-gris"
+);
+
+if (descripcionDafneGris) {
+    if (idioma === "en") {
+        descripcionDafneGris.textContent =
+            "Large wallet made of 100% genuine leather " +
+            "in a gray shade with floral embossing, " +
+            "double zipper closure, and gold-tone hardware.";
+    } else {
+        descripcionDafneGris.textContent =
+            "Carterón elaborado en 100% piel genuina, " +
+            "en tono gris con grabado floral, " +
+            "doble cierre y herrajes dorados.";
+    }
+}
+
+// Translation for Paulet Guinda
+const descripcionPauletGuinda = document.querySelector(
+    ".descripcion-paulet-guinda"
+);
+
+if (descripcionPauletGuinda) {
+    if (idioma === "en") {
+        descripcionPauletGuinda.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a burgundy shade, with a gold-tone zipper " +
+            "and a spacious, elegant, and modern design.";
+    } else {
+        descripcionPauletGuinda.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono guinda, con cierre dorado y " +
+            "un diseño amplio, elegante y moderno.";
+    }
+}
+
+// Translation for Paulet Oscura
+const descripcionPauletOscura = document.querySelector(
+    ".descripcion-paulet-oscura"
+);
+
+if (descripcionPauletOscura) {
+    if (idioma === "en") {
+        descripcionPauletOscura.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a dark shade, with gold-tone hardware " +
+            "and a spacious, elegant, and versatile design.";
+    } else {
+        descripcionPauletOscura.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono oscuro, con herrajes dorados " +
+            "y un diseño amplio, elegante y versátil.";
+    }
+}
+
+// Translation for Isabel Oscura
+const descripcionIsabelOscura = document.querySelector(
+    ".descripcion-isabel-oscura"
+);
+
+if (descripcionIsabelOscura) {
+    if (idioma === "en") {
+        descripcionIsabelOscura.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a dark shade with floral embossing, " +
+            "gold-tone hardware, and a decorative tassel.";
+    } else {
+        descripcionIsabelOscura.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono oscuro con grabado floral, " +
+            "herrajes dorados y borla decorativa.";
+    }
+}
+
+// Translation for Isabel Azul Mezclilla
+const descripcionIsabelAzulMezclilla = document.querySelector(
+    ".descripcion-isabel-azul-mezclilla"
+);
+
+if (descripcionIsabelAzulMezclilla) {
+    if (idioma === "en") {
+        descripcionIsabelAzulMezclilla.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a denim-blue shade with floral embossing, " +
+            "brown handles, and a decorative tassel.";
+    } else {
+        descripcionIsabelAzulMezclilla.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono azul mezclilla con grabado floral, " +
+            "asas en color café y borla decorativa.";
+    }
+}
+
+// Translation for Letty
+const descripcionLetty = document.querySelector(
+    ".descripcion-letty"
+);
+
+if (descripcionLetty) {
+    if (idioma === "en") {
+        descripcionLetty.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a beige shade, with gold-tone hardware, " +
+            "a decorative tassel, and a matching cosmetic pouch.";
+    } else {
+        descripcionLetty.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono beige, con herrajes dorados, " +
+            "borla decorativa y cosmetiquera a juego.";
+    }
+}
+
+// Translation for Rebeca Oscura
+const descripcionRebecaOscura = document.querySelector(
+    ".descripcion-rebeca-oscura"
+);
+
+if (descripcionRebecaOscura) {
+    if (idioma === "en") {
+        descripcionRebecaOscura.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a dark shade with floral embossing, " +
+            "a metal clasp, and an elegant handcrafted design.";
+    } else {
+        descripcionRebecaOscura.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono oscuro con grabado floral, " +
+            "broche metálico y un elegante diseño artesanal.";
+    }
+}
+
+// Translation for Irazu Vino
+const descripcionIrazuVino = document.querySelector(
+    ".descripcion-irazu-vino"
+);
+
+if (descripcionIrazuVino) {
+    if (idioma === "en") {
+        descripcionIrazuVino.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a wine-red shade with crocodile-style embossing, " +
+            "a top handle, and a gold-tone clasp.";
+    } else {
+        descripcionIrazuVino.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono vino con grabado tipo cocodrilo, " +
+            "asa superior y broche dorado.";
+    }
+}
+
+// Translation for Irazu Oscura
+const descripcionIrazuOscura = document.querySelector(
+    ".descripcion-irazu-oscura"
+);
+
+if (descripcionIrazuOscura) {
+    if (idioma === "en") {
+        descripcionIrazuOscura.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a dark shade with crocodile-style embossing, " +
+            "a top handle, and a gold-tone clasp.";
+    } else {
+        descripcionIrazuOscura.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono oscuro con grabado tipo cocodrilo, " +
+            "asa superior y broche dorado.";
+    }
+}
+
+// Translation for Elisa
+const descripcionElisa = document.querySelector(
+    ".descripcion-elisa"
+);
+
+if (descripcionElisa) {
+    if (idioma === "en") {
+        descripcionElisa.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a brown shade with a pebbled texture, " +
+            "a long handle, and an elegant, versatile design.";
+    } else {
+        descripcionElisa.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono café, con textura flother, " +
+            "asa larga y un diseño elegante y versátil.";
+    }
+}
+
+// Translation for Luz Gris
+const descripcionLuzGris = document.querySelector(
+    ".descripcion-luz-gris"
+);
+
+if (descripcionLuzGris) {
+    if (idioma === "en") {
+        descripcionLuzGris.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a gray shade with floral embossing, " +
+            "a brown handle, and an elegant handcrafted design.";
+    } else {
+        descripcionLuzGris.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono gris con grabado floral, " +
+            "asa color café y un elegante diseño artesanal.";
+    }
+}
+
+// Translation for Luz Cafe Claro
+const descripcionLuzCafeClaro = document.querySelector(
+    ".descripcion-luz-cafe-claro"
+);
+
+if (descripcionLuzCafeClaro) {
+    if (idioma === "en") {
+        descripcionLuzCafeClaro.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a light brown shade with floral embossing, " +
+            "a top handle, and delicate handcrafted details.";
+    } else {
+        descripcionLuzCafeClaro.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono café claro con grabado floral, " +
+            "asa superior y delicados acabados artesanales.";
+    }
+}
+
+// Translation for Luz Cafe Oscuro
+const descripcionLuzCafeOscuro = document.querySelector(
+    ".descripcion-luz-cafe-oscuro"
+);
+
+if (descripcionLuzCafeOscuro) {
+    if (idioma === "en") {
+        descripcionLuzCafeOscuro.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a dark brown shade with floral embossing, " +
+            "a top handle, and an elegant handcrafted design.";
+    } else {
+        descripcionLuzCafeOscuro.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono café oscuro con grabado floral, " +
+            "asa superior y un diseño artesanal elegante.";
+    }
+}
+
+// Translation for Cartera Yare Gris Chocolate
+const descripcionYareGrisChocolate = document.querySelector(
+    ".descripcion-yare-gris-chocolate"
+);
+
+if (descripcionYareGrisChocolate) {
+    if (idioma === "en") {
+        descripcionYareGrisChocolate.textContent =
+            "Wallet made of 100% genuine leather " +
+            "in a chocolate-gray shade with floral embossing, " +
+            "a gold-tone zipper, and elegant handcrafted details.";
+    } else {
+        descripcionYareGrisChocolate.textContent =
+            "Cartera elaborada en 100% piel genuina, " +
+            "en tono gris chocolate con grabado floral, " +
+            "cierre dorado y elegantes acabados artesanales.";
+    }
+}
+
+// Translation for Cartera Yare Blanco con Oscuro
+const descripcionYareBlancoOscuro = document.querySelector(
+    ".descripcion-yare-blanco-oscuro"
+);
+
+if (descripcionYareBlancoOscuro) {
+    if (idioma === "en") {
+        descripcionYareBlancoOscuro.textContent =
+            "Wallet made of 100% genuine leather " +
+            "with floral embossing in white and dark shades, " +
+            "brown accents, and a gold-tone zipper.";
+    } else {
+        descripcionYareBlancoOscuro.textContent =
+            "Cartera elaborada en 100% piel genuina, " +
+            "con grabado floral en tonos blanco y oscuro, " +
+            "detalles color café y cierre dorado.";
+    }
+}
+
+// Translation for Cartera Yare Oscura
+const descripcionYareOscura = document.querySelector(
+    ".descripcion-yare-oscura"
+);
+
+if (descripcionYareOscura) {
+    if (idioma === "en") {
+        descripcionYareOscura.textContent =
+            "Wallet made of 100% genuine leather " +
+            "in a dark shade with a pebbled texture, " +
+            "a gold-tone zipper, and a classic, elegant design.";
+    } else {
+        descripcionYareOscura.textContent =
+            "Cartera elaborada en 100% piel genuina, " +
+            "en tono oscuro con textura flother, " +
+            "cierre dorado y un diseño clásico y elegante.";
+    }
+}
+
+// Translation for Cartera Lulu Chocolate
+const descripcionLuluChocolate = document.querySelector(
+    ".descripcion-lulu-chocolate"
+);
+
+if (descripcionLuluChocolate) {
+    if (idioma === "en") {
+        descripcionLuluChocolate.textContent =
+            "Wallet made of 100% genuine leather " +
+            "in a chocolate-brown shade with a pebbled texture, " +
+            "a gold-tone zipper, and a practical, elegant design.";
+    } else {
+        descripcionLuluChocolate.textContent =
+            "Cartera elaborada en 100% piel genuina, " +
+            "en tono chocolate con textura flother, " +
+            "cierre dorado y un diseño práctico y elegante.";
+    }
+}
+
+// Translation for Cartera Lulu Miel
+const descripcionLuluMiel = document.querySelector(
+    ".descripcion-lulu-miel"
+);
+
+if (descripcionLuluMiel) {
+    if (idioma === "en") {
+        descripcionLuluMiel.textContent =
+            "Wallet made of 100% genuine leather " +
+            "in a dark honey shade with a pebbled texture, " +
+            "a gold-tone zipper, and an elegant, versatile design.";
+    } else {
+        descripcionLuluMiel.textContent =
+            "Cartera elaborada en 100% piel genuina, " +
+            "en tono miel oscura con textura flother, " +
+            "cierre dorado y un diseño elegante y versátil.";
+    }
+}
+
 // Traducción de Rocio Azul con Dorado
 const descripcionRocioAzulDorado = document.querySelector(
   ".descripcion-rocio-azul-dorado"
