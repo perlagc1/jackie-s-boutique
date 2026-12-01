@@ -2180,6 +2180,115 @@ const fotosAdicionales = {
   "Sobre 2 side to side.png"
 ],
 
+"Paloma Oscura": [
+    "Paloma Oscura Collage.png",
+    "Paloma oscura portrait.png",
+    "Paloma oscura side to side.png"
+],
+
+"Carterón Dafne Gris": [
+    "Carteron Dafne Gris Collage.png",
+    "Carteron Dafne gris portrait.png",
+    "Carteron Dafne gris side to side.png"
+],
+
+"Paulet Guinda": [
+    "Paulet Guinda collage.png",
+    "Paulet Guinda portrait.png",
+    "Paulet Guinda side to side.png"
+],
+
+"Paulet Oscura": [
+    "Paulet Oscura collage.png",
+    "Paulet Oscura portrait.png",
+    "Paulet Oscura side to side.png"
+],
+
+"Isabel Oscura": [
+    "Isabel Oscura Collage.png",
+    "Isabel Oscura portrait.png",
+    "Isabel Oscura side to side.png"
+],
+
+"Isabel Azul Mezclilla": [
+    "Isabel Azul Mezclilla collage.png",
+    "Isabel Azul Mezclilla portrait.png",
+    "Isabel Azul Mezclilla side to side.png"
+],
+
+"Letty": [
+    "Letty collage.png",
+    "Letty portrait.png",
+    "Letty side to side.png"
+],
+
+"Rebeca Oscura": [
+    "Rebeca Oscura collage.png",
+    "Rebeca Oscura portrait.png",
+    "Rebeca Oscura side to side.png"
+],
+
+"Irazu Vino": [
+    "Irazu Vino collage.png",
+    "Irazu Vino portrait.png",
+    "Irazu Vino side to side.png"
+],
+
+"Irazu Oscura": [
+    "Irazu Oscura collage.png",
+    "Irazu Oscura portrait.png",
+    "Irazu Oscura side to side.png"
+],
+
+"Elisa Flother": [
+    "Elisa Flother Collage.png",
+    "Elisa Flother portrait.png",
+    "Elisa Flother side to side.png"
+],
+
+"Luz Gris en Piel Graso": [
+    "Luz Gris en Piel Graso collage.png",
+    "Luz Gris en Piel Graso portrait.png",
+    "Luz Gris en Piel Graso side to side.png"
+],
+
+"Luz Cafe Claro en Piel Graso": [
+    "Luz Cafe Claro en Piel Graso Collage.png",
+    "Luz Cafe Claro en Piel Graso portrait.png",
+    "Luz Cafe Claro en Piel Graso side to side.png"
+],
+
+"Luz Cafe Oscuro en Piel Graso": [
+    "Luz Cafe Oscuro en Piel Graso collage.png",
+    "Luz Cafe Oscuro en Piel Graso portrait.png",
+    "Luz Cafe Oscuro en Piel Graso side to side.png"
+],
+
+"Cartera Yare Gris Chocolate": [
+    "Cartera Yare Gris Chocolate collage.png",
+    "Cartera Yare Gris Chocolate portrait.png"
+],
+
+"Cartera Yare Blanco con Oscuro": [
+    "Cartera Yare Blanco con Oscuro collage.png",
+    "Cartera Yare Blanco con Oscuro portrait.png"
+],
+
+"Cartera Yare Oscura Flother": [
+    "Cartera Yare Oscura Flother collage.png",
+    "Cartera Yare Oscura Flother portrait.png"
+],
+
+"Cartera Lulu Chocolate Flother": [
+    "Cartera Lulu Chocolate Flother collage.png",
+    "Cartera Lulu Chocolate Flother portrait.png"
+],
+
+"Cartera Lulu Miel Oscura Flother": [
+    "Cartera Lulu Miel Oscura Flother collage.png",
+    "Cartera Lulu Miel Oscura Flother portrait.png"
+],
+
 "Valeria": [
   "Valeria Collage.png",
   "Valeria Portrait.png",
