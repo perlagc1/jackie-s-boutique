@@ -1168,6 +1168,90 @@ if (descripcionRebecaOscura) {
     }
 }
 
+// Translation for Rebeca
+const descripcionRebeca = document.querySelector(
+    ".descripcion-rebeca"
+);
+
+if (descripcionRebeca) {
+    if (idioma === "en") {
+        descripcionRebeca.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a white shade with a pebbled leather finish, " +
+            "a metal clasp, and an elegant handcrafted design.";
+    } else {
+        descripcionRebeca.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono blanco con piel flother, " +
+            "broche metálico y un elegante diseño artesanal.";
+    }
+}
+
+// Translation for Rebeca Chocolate
+const descripcionRebecaChocolate = document.querySelector(
+    ".descripcion-rebeca-chocolate"
+);
+
+if (descripcionRebecaChocolate) {
+    if (idioma === "en") {
+        descripcionRebecaChocolate.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a chocolate shade with an oiled leather finish, " +
+            "floral embossing, a gold-tone metal clasp, " +
+            "and a decorative tassel.";
+    } else {
+        descripcionRebecaChocolate.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono chocolate con acabado graso, " +
+            "grabado floral, broche metálico dorado " +
+            "y borla decorativa.";
+    }
+}
+
+// Translation for Paola
+const descripcionPaola = document.querySelector(
+    ".descripcion-paola"
+);
+
+if (descripcionPaola) {
+    if (idioma === "en") {
+        descripcionPaola.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a teal blue shade with floral embossing, " +
+            "a honey-colored braided strap, and metal hardware. " +
+            "Its elegant handcrafted design is ideal " +
+            "for any occasion.";
+    } else {
+        descripcionPaola.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono azul petróleo con grabado floral, " +
+            "asa trenzada en tono miel y herrajes metálicos. " +
+            "Su diseño elegante y artesanal es ideal " +
+            "para cualquier ocasión.";
+    }
+}
+
+// Translation for Paulet Oro Rosado
+const descripcionPauletOroRosado = document.querySelector(
+    ".descripcion-paulet-oro-rosado"
+);
+
+if (descripcionPauletOroRosado) {
+    if (idioma === "en") {
+        descripcionPauletOroRosado.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a rose gold shade with a pebbled leather finish, " +
+            "gold-tone hardware, and a beautiful floral scarf " +
+            "that complements its elegant design.";
+    } else {
+        descripcionPauletOroRosado.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono oro rosado con textura flother, " +
+            "herrajes dorados y una hermosa mascada " +
+            "floral que complementa su diseño elegante.";
+    }
+}
+
 // Translation for Irazu Vino
 const descripcionIrazuVino = document.querySelector(
     ".descripcion-irazu-vino"
