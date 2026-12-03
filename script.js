@@ -2110,6 +2110,29 @@ const fotosAdicionales = {
   "Diana Portrait.png",
   "Diana side to side.png",
 ],
+"Rebeca": [
+  "Rebeca collage.png",
+  "Rebeca portrait.jpg",
+  "Rebeca side to side.png",
+],
+
+"Rebeca Chocolate": [
+  "Rebeca Chocolate collage.png",
+    "Rebeca Chocolate portrait.png",
+    "Rebeca Chocolate side to side.png"
+],
+
+"Paola": [
+    "Paola collage.png",
+    "Paola portrait.jpg",
+    "Paola side to side.png"
+],
+
+"Paulet Oro Rosado": [
+    "Paulet Oro Rosado collage.png",
+    "Paulet Oro Rosado portrait.jpg",
+    "Paulet Oro Rosado side to side.png"
+],
 
 "Isabel": [
   "Isabel Collage.png",
