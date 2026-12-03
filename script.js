@@ -4,13 +4,12 @@ let carrito = [];
 let metodoPagoSeleccionado = "";
 const productosAgotados = ["Arely", "Sofi"];
 
-// ===== SHARING OUR BLESSINGS PROMOTION - 15% OFF =====
+// ===== BIRTHDAY PROMOTION - 20% OFF =====
 
-const descuentoPromocion = 0.15;
+const descuentoPromocion = 0.20;
 
-const inicioPromocion = new Date("2026-11-26T00:00:00-06:00");
-const finPromocion = new Date("2026-11-30T00:00:00-06:00");
-
+const inicioPromocion = new Date("2026-12-03T00:00:00-06:00");
+const finPromocion = new Date("2026-12-04T00:00:00-06:00");
 function promocionActiva() {
     const ahora = new Date();
 
@@ -70,7 +69,7 @@ function mostrarPreciosPromocion() {
                     $${precioNuevo.toFixed(2)}
                 </span>
                 <span style="color: #B22222;">
-                    (${idiomaActual === "en" ? "15% OFF" : "15% de descuento"})
+                    (${idiomaActual === "en" ? "20% OFF" : "20% de descuento"})
                 </span>
             `;
         } else {
@@ -2651,26 +2650,32 @@ function mostrarBannerPromocion() {
     }
 
     banner.hidden = !promocionActiva();
+    // Stop the birthday video when the promotion expires
+const video = banner.querySelector(".promocion-musica iframe");
+
+if (video && banner.hidden) {
+    video.removeAttribute("src");
+}
 
     const ingles = idiomaActual === "en";
 
     document.getElementById("promocion-titulo").textContent =
-        ingles
-            ? "Sharing Our Blessings"
-            : "Compartiendo mis Bendiciones";
+    ingles
+        ? "🎂 My Birthday, Your Gift! 🎁"
+        : "🎂 ¡Mi cumpleaños, tu regalo! 🎁";
 
     document.getElementById("promocion-descuento").textContent =
         ingles ? "OFF" : "DE DESCUENTO";
 
     document.getElementById("promocion-fechas").textContent =
-        ingles
-            ? "NOVEMBER 26 – 29"
-            : "26 – 29 DE NOVIEMBRE";
+    ingles
+        ? "TODAY ONLY - DECEMBER 3"
+        : "SOLO HOY - 3 DE DICIEMBRE";
 
-    document.getElementById("promocion-mensaje").textContent =
-        ingles
-            ? "Let us celebrate God's blessings together."
-            : "Celebremos juntos las bendiciones de Dios.";
+document.getElementById("promocion-mensaje").textContent =
+    ingles
+        ? "Celebrating another year of life and sharing God's blessings with you."
+        : "Celebrando un año más de vida y compartiendo las bendiciones de Dios contigo.";
 
     document.getElementById("promocion-condiciones").textContent =
         ingles

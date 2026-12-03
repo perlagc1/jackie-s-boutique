@@ -823,3 +823,55 @@ article .ver-mas-fotos:hover { color: #fff; }
     margin-right: auto;
     text-align: center;
 }
+
+/* ===== BIRTHDAY PROMOTION PHOTO LAYOUT ===== */
+
+#banner-promocion .promocion-marco {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+.promocion-foto {
+    flex: 0 1 35%;
+    min-width: 0;
+}
+
+.promocion-foto img {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+    margin: 0 auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.promocion-contenido {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+/* ===== MOBILE BIRTHDAY BANNER ===== */
+
+@media (max-width: 768px) {
+    #banner-promocion .promocion-marco {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .promocion-foto {
+        width: 100%;
+    }
+
+    .promocion-foto img {
+        max-width: 260px;
+    }
+
+    .promocion-contenido {
+        width: 100%;
+    }
+}
