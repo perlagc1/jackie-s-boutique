@@ -761,7 +761,8 @@ article .ver-mas-fotos:hover { color: #fff; }
     display: none !important;
 }
 
-#banner-promocion {
+#banner-promocion,
+#nuestras-bendiciones {
     background: #FAF2EF;
     color: #713C60;
     font-family: Georgia, serif;
@@ -772,12 +773,14 @@ article .ver-mas-fotos:hover { color: #fff; }
     box-sizing: border-box;
 }
 
-#banner-promocion .promocion-marco {
+#banner-promocion .promocion-marco,
+#nuestras-bendiciones .promocion-marco {
     border: 1px solid #B99A62;
     padding: 30px 15px;
 }
 
-#promocion-titulo {
+#promocion-titulo,
+#bendiciones-titulo {
     font-family: Georgia, serif;
     font-size: clamp(24px, 4vw, 36px);
     font-weight: normal;
@@ -816,7 +819,8 @@ article .ver-mas-fotos:hover { color: #fff; }
 
 /* ===== PROMOTION TEXT ALIGNMENT ===== */
 
-#banner-promocion p {
+#banner-promocion p,
+#nuestras-bendiciones p {
     width: 100%;
     max-width: none;
     margin-left: auto;
@@ -826,7 +830,8 @@ article .ver-mas-fotos:hover { color: #fff; }
 
 /* ===== BIRTHDAY PROMOTION PHOTO LAYOUT ===== */
 
-#banner-promocion .promocion-marco {
+#banner-promocion .promocion-marco,
+#nuestras-bendiciones .promocion-marco {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -858,7 +863,8 @@ article .ver-mas-fotos:hover { color: #fff; }
 /* ===== MOBILE BIRTHDAY BANNER ===== */
 
 @media (max-width: 768px) {
-    #banner-promocion .promocion-marco {
+    #banner-promocion .promocion-marco,
+#nuestras-bendiciones .promocion-marco {
         flex-direction: column;
         gap: 20px;
     }

@@ -587,7 +587,22 @@ mostrarBannerPromocion();
 
     // Cambiar idioma del documento
     document.documentElement.lang = idioma;
+    
+    // Translate Our Blessings section
+    const bendicionesTitulo = document.getElementById("bendiciones-titulo");
+    const bendicionesMensaje = document.getElementById("bendiciones-mensaje");
 
+    if (bendicionesTitulo && bendicionesMensaje) {
+        if (idioma === "en") {
+            bendicionesTitulo.textContent = "Our Blessings";
+            bendicionesMensaje.textContent =
+                "Every blessing God gives us is an opportunity to share love, joy, and gratitude. Thank you for being part of our story and supporting Jackie's Boutique.";
+        } else {
+            bendicionesTitulo.textContent = "Nuestras Bendiciones";
+            bendicionesMensaje.textContent =
+                "Cada bendición que Dios nos regala es una oportunidad para compartir amor, alegría y gratitud. Gracias por ser parte de nuestra historia y por apoyar a Jackie's Boutique.";
+        }
+    }
 
     // Traducción de la descripción de Arely
 const descripcionArely = document.querySelector(".descripcion-arely");
