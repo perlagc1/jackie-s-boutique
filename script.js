@@ -2242,8 +2242,8 @@ const fotosAdicionales = {
 ],
 
 "Perla": [
-  "Perla.png",
-  "Perla2.png",
+  "Perla side to side.png",
+  "Perla portrait.png",
   "Perla Collage.png"
 ],
 
