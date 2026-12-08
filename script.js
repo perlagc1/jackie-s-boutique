@@ -2378,14 +2378,14 @@ const fotosAdicionales = {
   ],
   
 "Arely Oscura": [
-  "Arely en oscuro.png",
-  "Studio Diptych with Arely Oscuro Handbag.png",
-  "Arely Black Leather Bag Collage.png"
+    "Arely en oscuro.png",
+    "Studio Diptych with Arely Oscuro Handbag.png",
+    "Arely Black Leather Bag Collage.png"
 ],
      
 "Arely Oscura de Broche": [
-  "Arely Oscura de Broche Collage.png",
-  "Arely Oscura de Broche Portrait.jpg",
+  "Arely Oscura de Broche collage.png",
+  "Arely Oscura de Broche portrait.jpg",
   "Arely Oscura de Broche side to side.png"
 ],
 
@@ -2407,7 +2407,7 @@ const fotosAdicionales = {
 
     "Cloe Ladrillo": [
         "Cloe Ladrillo collage.png",
-        "Cloe Ladrillo Portrait.jpg",
+        "Cloe Ladrillo portrait.jpg",
         "Cloe Ladrillo side to side.png"
     ],
 
