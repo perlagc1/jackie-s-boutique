@@ -635,7 +635,20 @@ if (descripcionArely) {
     "Arely Oscura": {
       es: "Bolsa de piel 100% genuina en tono oscuro, con detalles artesanales que le dan un estilo elegante y sofisticado.",
       en: "A 100% genuine leather handbag in a dark shade, featuring handcrafted details for an elegant, sophisticated look."
-    }
+    },
+    "Arely Oscura de Broche": {
+    es: "Bolsa elaborada en 100% piel genuina, " +
+        "en tono oscuro con grabado floral " +
+        "y broche metálico en tono dorado. " +
+        "Su diseño elegante y artesanal es ideal " +
+        "para cualquier ocasión.",
+
+    en: "Handbag made of 100% genuine leather " +
+        "in a dark shade with floral embossing " +
+        "and a gold-tone metal clasp. " +
+        "Its elegant handcrafted design is ideal " +
+        "for any occasion."
+}
   };
 
   document.querySelectorAll(".productos article").forEach(articulo => {
@@ -823,6 +836,29 @@ if (descripcionCloeGris) {
             "Una cartera artesanal elaborada en 100% piel, " +
             "con un elegante tono gris y detalles florales " +
             "que le dan un estilo moderno y sofisticado.";
+    }
+}
+
+// Translation for Cloe Ladrillo
+const descripcionCloeLadrillo = document.querySelector(
+    ".descripcion-cloe-ladrillo"
+);
+
+if (descripcionCloeLadrillo) {
+    if (idioma === "en") {
+        descripcionCloeLadrillo.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in a brick-red shade with floral embossing " +
+            "and a gold-tone metal clasp. " +
+            "Compact, elegant, and handcrafted design, " +
+            "ideal for any occasion.";
+    } else {
+        descripcionCloeLadrillo.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono ladrillo con grabado floral " +
+            "y broche metálico dorado. " +
+            "Diseño compacto, elegante y artesanal, " +
+            "ideal para cualquier ocasión.";
     }
 }
 
@@ -1245,6 +1281,29 @@ if (descripcionPaola) {
     }
 }
 
+// Translation for Paola Chocolate
+const descripcionPaolaChocolate = document.querySelector(
+    ".descripcion-paola-chocolate"
+);
+
+if (descripcionPaolaChocolate) {
+    if (idioma === "en") {
+        descripcionPaolaChocolate.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in chocolate brown with floral embossing " +
+            "and metal hardware. " +
+            "Its elegant handcrafted design is ideal " +
+            "for any occasion.";
+    } else {
+        descripcionPaolaChocolate.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono chocolate con grabado floral " +
+            "y herrajes metálicos. " +
+            "Su diseño elegante y artesanal es ideal " +
+            "para cualquier ocasión.";
+    }
+}
+
 // Translation for Paulet Oro Rosado
 const descripcionPauletOroRosado = document.querySelector(
     ".descripcion-paulet-oro-rosado"
@@ -1304,6 +1363,27 @@ if (descripcionIrazuOscura) {
     }
 }
 
+// Translation for Irazu Roja
+const descripcionIrazuRoja = document.querySelector(
+    ".descripcion-irazu-roja"
+);
+
+if (descripcionIrazuRoja) {
+    if (idioma === "en") {
+        descripcionIrazuRoja.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in red with crocodile-style embossing, " +
+            "a top handle and a gold-tone clasp. " +
+            "Elegant and sophisticated design.";
+    } else {
+        descripcionIrazuRoja.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en color rojo con grabado tipo cocodrilo, " +
+            "asa superior y broche dorado. " +
+            "Diseño elegante y sofisticado.";
+    }
+}
+
 // Translation for Elisa
 const descripcionElisa = document.querySelector(
     ".descripcion-elisa"
@@ -1320,6 +1400,90 @@ if (descripcionElisa) {
             "Bolsa elaborada en 100% piel genuina, " +
             "en tono café, con textura flother, " +
             "asa larga y un diseño elegante y versátil.";
+    }
+}
+
+// Translation for Dominica Roja
+const descripcionDominicaRoja = document.querySelector(
+    ".descripcion-dominica-roja"
+);
+
+if (descripcionDominicaRoja) {
+    if (idioma === "en") {
+        descripcionDominicaRoja.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in red with a pebbled texture, " +
+            "short handles and an adjustable shoulder strap. " +
+            "Elegant, spacious, and versatile design.";
+    } else {
+        descripcionDominicaRoja.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en color rojo, con textura flother, " +
+            "asas cortas y correa larga ajustable. " +
+            "Diseño elegante, amplio y versátil.";
+    }
+}
+
+// Translation for Dominica Rosita
+const descripcionDominicaRosita = document.querySelector(
+    ".descripcion-dominica-rosita"
+);
+
+if (descripcionDominicaRosita) {
+    if (idioma === "en") {
+        descripcionDominicaRosita.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in light pink with a pebbled texture, " +
+            "short handles and an adjustable shoulder strap. " +
+            "Elegant, spacious, and versatile design.";
+    } else {
+        descripcionDominicaRosita.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono rosa claro, con textura flother, " +
+            "asas cortas y correa larga ajustable. " +
+            "Diseño elegante, amplio y versátil.";
+    }
+}
+
+// Translation for Monse
+const descripcionMonse = document.querySelector(
+    ".descripcion-monse"
+);
+
+if (descripcionMonse) {
+    if (idioma === "en") {
+        descripcionMonse.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in black with floral embossing, " +
+            "short handles and an adjustable shoulder strap. " +
+            "Elegant, spacious, and versatile design.";
+    } else {
+        descripcionMonse.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en color negro con grabado floral, " +
+            "asas cortas y correa larga ajustable. " +
+            "Diseño elegante, amplio y versátil.";
+    }
+}
+
+// Translation for Giselle Chocolate
+const descripcionGiselleChocolate = document.querySelector(
+    ".descripcion-giselle-chocolate"
+);
+
+if (descripcionGiselleChocolate) {
+    if (idioma === "en") {
+        descripcionGiselleChocolate.textContent =
+            "Handbag made of 100% genuine leather " +
+            "in chocolate brown with floral embossing, " +
+            "dark brown handles and gold-tone details. " +
+            "Elegant, spacious, and versatile design.";
+    } else {
+        descripcionGiselleChocolate.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono chocolate con grabado floral, " +
+            "asas en tono café oscuro y detalles dorados. " +
+            "Diseño elegante, amplio y versátil.";
     }
 }
 
@@ -1840,6 +2004,29 @@ if (descripcionCarteraEstefy) {
   }
 }
 
+// Translation for Cartera Estefy Laminada
+const descripcionCarteraEstefyLaminada = document.querySelector(
+    ".descripcion-cartera-estefy-laminada"
+);
+
+if (descripcionCarteraEstefyLaminada) {
+    if (idioma === "en") {
+        descripcionCarteraEstefyLaminada.textContent =
+            "Wallet made from 100% genuine leather, " +
+            "with cowhide hair details and a laminated finish. " +
+            "Its elegant, compact, and practical design is ideal " +
+            "for complementing your style and carrying " +
+            "your everyday essentials.";
+    } else {
+        descripcionCarteraEstefyLaminada.textContent =
+            "Cartera elaborada en 100% piel genuina, " +
+            "con detalles de pelo de res y acabado laminado. " +
+            "Su diseño elegante, compacto y práctico es ideal " +
+            "para complementar tu estilo y llevar " +
+            "tus artículos esenciales.";
+    }
+}
+
 /* ===== CARTERÓN DAFNE GRIS OSCURO ===== */
 
 const descripcionCarteronDafneGris = document.querySelector(
@@ -2142,6 +2329,12 @@ const fotosAdicionales = {
     "Paola side to side.png"
 ],
 
+"Paola Chocolate": [
+    "Paola Chocolate collage.png",
+    "Paola Chocolate portrait.png",
+    "Paola Chocolate side to side.png"
+],
+
 "Paulet Oro Rosado": [
     "Paulet Oro Rosado collage.png",
     "Paulet Oro Rosado portrait.jpg",
@@ -2189,7 +2382,13 @@ const fotosAdicionales = {
   "Studio Diptych with Arely Oscuro Handbag.png",
   "Arely Black Leather Bag Collage.png"
 ],
-        
+     
+"Arely Oscura de Broche": [
+  "Arely Oscura de Broche Collage.png",
+  "Arely Oscura de Broche Portrait.jpg",
+  "Arely Oscura de Broche side to side.png"
+],
+
 "Cloe": [
   "Cloe Teal Embossed Leather Bag Collage.png",
   "Cloe Teal Embossed Handbag Style Showcase.png",
@@ -2205,6 +2404,13 @@ const fotosAdicionales = {
         "Cloe Gris  Floral Clutch.png",
         "Side-by-Side Cloe Gris Portraits.png"
     ],
+
+    "Cloe Ladrillo": [
+        "Cloe Ladrillo collage.png",
+        "Cloe Ladrillo Portrait.jpg",
+        "Cloe Ladrillo side to side.png"
+    ],
+
     "Michel": [
         "Michel Pink Embossed Leather Handbag.png",
         "Michel rosa con toques dorados.png",
@@ -2361,10 +2567,40 @@ const fotosAdicionales = {
     "Irazu Oscura side to side.png"
 ],
 
+"Irazu Roja": [
+    "Irazu Roja collage.png",
+    "Irazu Roja portrait.jpg",
+    "Irazu Roja side to side.png"
+],
+
 "Elisa Flother": [
     "Elisa Flother Collage.png",
     "Elisa Flother portrait.png",
     "Elisa Flother side to side.png"
+],
+
+"Dominica Roja": [
+    "Dominica Roja collage.png",
+    "Dominica Roja portrait.jpg",
+    "Dominica Roja side to side.png"
+],
+
+"Dominica Rosita": [
+    "Dominica Rosita collage.png",
+    "Dominica Rosita portrait.jpg",
+    "Dominica Rosita side to side.png"
+],
+
+"Monse": [
+    "Monse collage.png",
+    "Monse portrait.jpg",
+    "Monse side to side.png"
+],
+
+"Giselle Chocolate": [
+    "Giselle Chocolate collage.png",
+    "Giselle Chocolate portrait.jpg",
+    "Giselle Chocolate side to side.png"
 ],
 
 "Luz Gris en Piel Graso": [
@@ -2553,6 +2789,12 @@ const fotosAdicionales = {
   "Cartera Estefy portrait.png",
   "Cartera Estefy side to side.png"
 ],
+
+"Cartera Estefy Laminada": [
+  "Cartera Estefy Laminada collage.png",
+  "Cartera Estefy Laminada portrait.jpg",
+  "Cartera Estefy Laminada side to side.png"
+]
 
 };
 
