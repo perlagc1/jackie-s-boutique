@@ -2,7 +2,12 @@
 
 let carrito = [];
 let metodoPagoSeleccionado = "";
-const productosAgotados = ["Arely", "Sofi"];
+const productosAgotados = [
+    "Arely",
+    "Sofi",
+    "Arely Azul Marino",
+    "Cloe Ladrillo"
+];
 
 // ===== SHARING BLESSINGS PROMOTION - 10% OFF =====
 
