@@ -4,12 +4,12 @@ let carrito = [];
 let metodoPagoSeleccionado = "";
 const productosAgotados = ["Arely", "Sofi"];
 
-// ===== BIRTHDAY PROMOTION - 20% OFF =====
+// ===== SHARING BLESSINGS PROMOTION - 10% OFF =====
 
-const descuentoPromocion = 0.20;
+const descuentoPromocion = 0.10;
 
-const inicioPromocion = new Date("2026-12-03T00:00:00-06:00");
-const finPromocion = new Date("2026-12-04T00:00:00-06:00");
+const inicioPromocion = new Date("2026-12-13T00:00:00-06:00");
+const finPromocion = new Date("2026-12-15T00:00:00-06:00");
 function promocionActiva() {
     const ahora = new Date();
 
@@ -69,7 +69,7 @@ function mostrarPreciosPromocion() {
                     $${precioNuevo.toFixed(2)}
                 </span>
                 <span style="color: #B22222;">
-                    (${idiomaActual === "en" ? "20% OFF" : "20% de descuento"})
+                    (${idiomaActual === "en" ? "10% OFF" : "10% de descuento"})
                 </span>
             `;
         } else {
@@ -2899,7 +2899,7 @@ setInterval(function () {
 
 // ===== BILINGUAL PROMOTION BANNER =====
 
-function mostrarBannerPromocion() {
+    function mostrarBannerPromocion() {
     const banner = document.getElementById("banner-promocion");
 
     if (!banner) {
@@ -2907,37 +2907,31 @@ function mostrarBannerPromocion() {
     }
 
     banner.hidden = !promocionActiva();
-    // Stop the birthday video when the promotion expires
-const video = banner.querySelector(".promocion-musica iframe");
-
-if (video && banner.hidden) {
-    video.removeAttribute("src");
-}
 
     const ingles = idiomaActual === "en";
 
     document.getElementById("promocion-titulo").textContent =
-    ingles
-        ? "🎂 My Birthday, Your Gift! 🎁"
-        : "🎂 ¡Mi cumpleaños, tu regalo! 🎁";
+        ingles
+            ? "🌹 Sharing Blessings 🌹"
+            : "🌹 Compartiendo Bendiciones 🌹";
 
     document.getElementById("promocion-descuento").textContent =
         ingles ? "OFF" : "DE DESCUENTO";
 
     document.getElementById("promocion-fechas").textContent =
-    ingles
-        ? "TODAY ONLY - DECEMBER 3"
-        : "SOLO HOY - 3 DE DICIEMBRE";
+        ingles
+            ? "UNTIL DECEMBER 14 AT 11:59 PM CST"
+            : "HASTA EL 14 DE DICIEMBRE A LAS 11:59 PM CST";
 
-document.getElementById("promocion-mensaje").textContent =
-    ingles
-        ? "Celebrating another year of life and sharing God's blessings with you."
-        : "Celebrando un año más de vida y compartiendo las bendiciones de Dios contigo.";
+    document.getElementById("promocion-mensaje").textContent =
+        ingles
+            ? "In gratitude to Our Lady of Guadalupe for so many blessings received, I want to share a little of that joy with you."
+            : "En agradecimiento a mi hermosa Madrecita de Guadalupe por tantas bendiciones recibidas, quiero compartir un poquito de esa alegría con ustedes.";
 
     document.getElementById("promocion-condiciones").textContent =
         ingles
-            ? "Taxes and shipping not included."
-            : "Impuestos y envío no incluidos.";
+            ? "Valid on available handbags, new purchases and new layaways. Excludes previous layaways, taxes and shipping. Cannot be combined with other promotions. While supplies last."
+            : "Válido en bolsas disponibles, compras y nuevos apartados. No aplica a apartados anteriores, impuestos ni envío. No acumulable con otras promociones. Hasta agotar existencias.";
 }
 
 mostrarBannerPromocion();
