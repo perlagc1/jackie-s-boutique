@@ -2092,6 +2092,390 @@ if (descripcionDafneChocolate) {
     }
 }
 
+/* ===== RUBY CHOCOLATE CON DORADO ===== */
+
+const descripcionRubyChocolateDorado = document.querySelector(
+    ".descripcion-ruby-chocolate-dorado"
+);
+
+if (descripcionRubyChocolateDorado) {
+    if (idioma === "en") {
+        descripcionRubyChocolateDorado.textContent =
+            "Handbag crafted from 100% genuine leather " +
+            "in a chocolate brown shade with gold-tone details. " +
+            "Its elegant and sophisticated design complements " +
+            "any occasion with a unique style.";
+    } else {
+        descripcionRubyChocolateDorado.textContent =
+            "Bolsa elaborada en 100% piel genuina, " +
+            "en tono chocolate con detalles dorados. " +
+            "Su diseño elegante y sofisticado complementa " +
+            "cualquier ocasión con un estilo único.";
+    }
+}
+
+/* ===== MIA PELO DE RES ===== */
+
+const descripcionMiaPeloRes = document.querySelector(
+    ".descripcion-mia-pelo-res"
+);
+
+if (descripcionMiaPeloRes) {
+    if (idioma === "en") {
+        descripcionMiaPeloRes.textContent =
+            "Handbag crafted from 100% genuine leather " +
+            "with cowhide hair. Its natural texture and " +
+            "elegant design add personality and " +
+            "distinction to any occasion.";
+    } else {
+        descripcionMiaPeloRes.textContent =
+            "Bolsa elaborada en 100% piel genuina " +
+            "con pelo de res. Su textura natural y " +
+            "diseño elegante aportan personalidad " +
+            "y distinción a cualquier ocasión.";
+    }
+}
+
+/* ===== ROCIO CHOCOLATE ===== */
+
+const descripcionRocioChocolate = document.querySelector(
+    ".descripcion-rocio-chocolate"
+);
+
+if (descripcionRocioChocolate) {
+    if (idioma === "en") {
+        descripcionRocioChocolate.textContent =
+            "Handbag crafted from 100% genuine pebbled leather " +
+            "in a chocolate brown shade. Its texture and elegant " +
+            "design offer a sophisticated and timeless style.";
+    } else {
+        descripcionRocioChocolate.textContent =
+            "Bolsa elaborada en 100% piel genuina flother " +
+            "en tono chocolate. Su textura y diseño elegante " +
+            "ofrecen un estilo sofisticado y atemporal.";
+    }
+}
+
+/* ===== ROCIO ROJA ===== */
+
+const descripcionRocioRoja = document.querySelector(
+    ".descripcion-rocio-roja"
+);
+
+if (descripcionRocioRoja) {
+    if (idioma === "en") {
+        descripcionRocioRoja.textContent =
+            "Handbag crafted from 100% genuine oiled leather " +
+            "in a red shade. Its color and elegant design " +
+            "add personality and distinction to your style.";
+    } else {
+        descripcionRocioRoja.textContent =
+            "Bolsa elaborada en 100% piel genuina graso " +
+            "en tono rojo. Su color y diseño elegante " +
+            "aportan personalidad y distinción a tu estilo.";
+    }
+}
+
+/* ===== ROCIO VERDE ===== */
+
+const descripcionRocioVerde = document.querySelector(
+    ".descripcion-rocio-verde"
+);
+
+if (descripcionRocioVerde) {
+    if (idioma === "en") {
+        descripcionRocioVerde.textContent =
+            "Handbag crafted from 100% genuine oiled leather " +
+            "in a green shade. Its sophisticated design combines " +
+            "elegance, personality, and versatility.";
+    } else {
+        descripcionRocioVerde.textContent =
+            "Bolsa elaborada en 100% piel genuina graso " +
+            "en tono verde. Su diseño sofisticado combina " +
+            "elegancia, personalidad y versatilidad.";
+    }
+}
+
+/* ===== DAMIANA GRIS CLARO ===== */
+
+const descripcionDamianaGrisClaro = document.querySelector(
+    ".descripcion-damiana-gris-claro"
+);
+
+if (descripcionDamianaGrisClaro) {
+    if (idioma === "en") {
+        descripcionDamianaGrisClaro.textContent =
+            "Handbag crafted from 100% genuine oiled leather " +
+            "in a light gray shade. Its elegant and versatile " +
+            "design complements any style.";
+    } else {
+        descripcionDamianaGrisClaro.textContent =
+            "Bolsa elaborada en 100% piel genuina graso " +
+            "en tono gris claro. Su diseño elegante y " +
+            "versátil complementa cualquier estilo.";
+    }
+}
+
+/* ===== DAMIANA GRIS OSCURO ===== */
+
+const descripcionDamianaGrisOscuro = document.querySelector(
+    ".descripcion-damiana-gris-oscuro"
+);
+
+if (descripcionDamianaGrisOscuro) {
+    if (idioma === "en") {
+        descripcionDamianaGrisOscuro.textContent =
+            "Handbag crafted from 100% genuine oiled leather " +
+            "in a dark gray shade. Its sophisticated design " +
+            "offers elegance and timeless style.";
+    } else {
+        descripcionDamianaGrisOscuro.textContent =
+            "Bolsa elaborada en 100% piel genuina graso " +
+            "en tono gris oscuro. Su diseño sofisticado " +
+            "ofrece elegancia y un estilo atemporal.";
+    }
+}
+
+/* ===== MILY ROJA ===== */
+
+const descripcionMilyRoja = document.querySelector(
+    ".descripcion-mily-roja"
+);
+
+if (descripcionMilyRoja) {
+    if (idioma === "en") {
+        descripcionMilyRoja.textContent =
+            "Handbag crafted from 100% genuine suede leather " +
+            "in a red shade. Its soft texture and elegant design " +
+            "add personality and distinction to your style.";
+    } else {
+        descripcionMilyRoja.textContent =
+            "Bolsa elaborada en 100% piel genuina de gamuza " +
+            "en tono rojo. Su textura suave y diseño elegante " +
+            "aportan personalidad y distinción a tu estilo.";
+    }
+}
+
+/* ===== MILY OSCURA ===== */
+
+const descripcionMilyOscura = document.querySelector(
+    ".descripcion-mily-oscura"
+);
+
+if (descripcionMilyOscura) {
+    if (idioma === "en") {
+        descripcionMilyOscura.textContent =
+            "Handbag crafted from 100% genuine suede leather " +
+            "in a dark shade. Its soft texture and sophisticated " +
+            "design offer elegance and versatility.";
+    } else {
+        descripcionMilyOscura.textContent =
+            "Bolsa elaborada en 100% piel genuina de gamuza " +
+            "en tono oscuro. Su textura suave y diseño " +
+            "sofisticado ofrecen elegancia y versatilidad.";
+    }
+}
+
+/* ===== CARTERA DAFNE AZUL ===== */
+
+const descripcionCarteraDafneAzul = document.querySelector(
+    ".descripcion-cartera-dafne-azul"
+);
+
+if (descripcionCarteraDafneAzul) {
+    if (idioma === "en") {
+        descripcionCarteraDafneAzul.textContent =
+            "Wallet crafted from 100% genuine oiled leather " +
+            "in a blue shade. Its practical and elegant design " +
+            "is ideal for complementing your everyday style.";
+    } else {
+        descripcionCarteraDafneAzul.textContent =
+            "Cartera elaborada en 100% piel genuina graso " +
+            "en tono azul. Su diseño práctico y elegante " +
+            "es ideal para complementar tu estilo diario.";
+    }
+}
+
+/* ===== CARTERA DAFNE CHOCOLATE ===== */
+
+const descripcionCarteraDafneChocolate = document.querySelector(
+    ".descripcion-cartera-dafne-chocolate"
+);
+
+if (descripcionCarteraDafneChocolate) {
+    if (idioma === "en") {
+        descripcionCarteraDafneChocolate.textContent =
+            "Wallet crafted from 100% genuine oiled leather " +
+            "in a dark chocolate brown shade. Its sophisticated " +
+            "design combines functionality and elegance.";
+    } else {
+        descripcionCarteraDafneChocolate.textContent =
+            "Cartera elaborada en 100% piel genuina graso " +
+            "en tono chocolate oscuro. Su diseño sofisticado " +
+            "combina funcionalidad y elegancia.";
+    }
+}
+
+/* ===== CARTERA DAFNE OSCURA ===== */
+
+const descripcionCarteraDafneOscura = document.querySelector(
+    ".descripcion-cartera-dafne-oscura"
+);
+
+if (descripcionCarteraDafneOscura) {
+    if (idioma === "en") {
+        descripcionCarteraDafneOscura.textContent =
+            "Wallet crafted from 100% genuine oiled leather " +
+            "in a dark shade. Its elegant and versatile design " +
+            "offers functionality and timeless style.";
+    } else {
+        descripcionCarteraDafneOscura.textContent =
+            "Cartera elaborada en 100% piel genuina graso " +
+            "en tono oscuro. Su diseño elegante y versátil " +
+            "ofrece funcionalidad y un estilo atemporal.";
+    }
+}
+
+/* ===== CARTERA YARE CAFESITA ===== */
+
+const descripcionCarteraYareCafesita = document.querySelector(
+    ".descripcion-cartera-yare-cafesita"
+);
+
+if (descripcionCarteraYareCafesita) {
+    if (idioma === "en") {
+        descripcionCarteraYareCafesita.textContent =
+            "Wallet crafted from 100% genuine oiled leather " +
+            "in a brown shade. Its practical and elegant design " +
+            "complements your everyday style.";
+    } else {
+        descripcionCarteraYareCafesita.textContent =
+            "Cartera elaborada en 100% piel genuina graso " +
+            "en tono café. Su diseño práctico y elegante " +
+            "complementa tu estilo diario.";
+    }
+}
+
+/* ===== CARTERA YARE OSCURA GRASO ===== */
+
+const descripcionCarteraYareOscuraGraso = document.querySelector(
+    ".descripcion-cartera-yare-oscura-graso"
+);
+
+if (descripcionCarteraYareOscuraGraso) {
+    if (idioma === "en") {
+        descripcionCarteraYareOscuraGraso.textContent =
+            "Wallet crafted from 100% genuine oiled leather " +
+            "in a dark shade. Its sophisticated design combines " +
+            "elegance and functionality.";
+    } else {
+        descripcionCarteraYareOscuraGraso.textContent =
+            "Cartera elaborada en 100% piel genuina graso " +
+            "en tono oscuro. Su diseño sofisticado combina " +
+            "elegancia y funcionalidad.";
+    }
+}
+
+/* ===== CARTERA YARE CAFE CLARO ===== */
+
+const descripcionCarteraYareCafeClaro = document.querySelector(
+    ".descripcion-cartera-yare-cafe-claro"
+);
+
+if (descripcionCarteraYareCafeClaro) {
+    if (idioma === "en") {
+        descripcionCarteraYareCafeClaro.textContent =
+            "Wallet crafted from 100% genuine oiled leather " +
+            "in a light brown shade. Its versatile and elegant " +
+            "design offers a natural and timeless style.";
+    } else {
+        descripcionCarteraYareCafeClaro.textContent =
+            "Cartera elaborada en 100% piel genuina graso " +
+            "en tono café claro. Su diseño versátil y " +
+            "elegante ofrece un estilo natural y atemporal.";
+    }
+}
+
+/* ===== CARTERA YARE GUINDA ===== */
+
+const descripcionCarteraYareGuinda = document.querySelector(
+    ".descripcion-cartera-yare-guinda"
+);
+
+if (descripcionCarteraYareGuinda) {
+    if (idioma === "en") {
+        descripcionCarteraYareGuinda.textContent =
+            "Wallet crafted from 100% genuine oiled leather " +
+            "in a burgundy shade. Its color and elegant design " +
+            "add personality and sophistication.";
+    } else {
+        descripcionCarteraYareGuinda.textContent =
+            "Cartera elaborada en 100% piel genuina graso " +
+            "en tono guinda. Su color y diseño elegante " +
+            "aportan personalidad y sofisticación.";
+    }
+}
+
+/* ===== CARTERA NICOL ROJA ===== */
+
+const descripcionCarteraNicolRoja = document.querySelector(
+    ".descripcion-cartera-nicol-roja"
+);
+
+if (descripcionCarteraNicolRoja) {
+    if (idioma === "en") {
+        descripcionCarteraNicolRoja.textContent =
+            "Wallet crafted from 100% genuine oiled leather " +
+            "in a red shade. Its practical and elegant design " +
+            "adds personality and distinction to your style.";
+    } else {
+        descripcionCarteraNicolRoja.textContent =
+            "Cartera elaborada en 100% piel genuina graso " +
+            "en tono rojo. Su diseño práctico y elegante " +
+            "aporta personalidad y distinción a tu estilo.";
+    }
+}
+
+/* ===== CARTERA NICOL AQUA ===== */
+
+const descripcionCarteraNicolAqua = document.querySelector(
+    ".descripcion-cartera-nicol-aqua"
+);
+
+if (descripcionCarteraNicolAqua) {
+    if (idioma === "en") {
+        descripcionCarteraNicolAqua.textContent =
+            "Wallet crafted from 100% genuine pebbled leather " +
+            "in an aqua shade. Its texture and elegant design " +
+            "combine freshness, style, and functionality.";
+    } else {
+        descripcionCarteraNicolAqua.textContent =
+            "Cartera elaborada en 100% piel genuina flother " +
+            "en tono aqua. Su textura y diseño elegante " +
+            "combinan frescura, estilo y funcionalidad.";
+    }
+}
+
+/* ===== CARTERA ARANZA ===== */
+
+const descripcionCarteraAranza = document.querySelector(
+    ".descripcion-cartera-aranza"
+);
+
+if (descripcionCarteraAranza) {
+    if (idioma === "en") {
+        descripcionCarteraAranza.textContent =
+            "Wallet crafted from 100% genuine leather " +
+            "in a dusty pink shade. Its delicate and elegant " +
+            "design combines femininity and functionality.";
+    } else {
+        descripcionCarteraAranza.textContent =
+            "Cartera elaborada en 100% piel genuina " +
+            "en tono rosa palo. Su diseño delicado y " +
+            "elegante combina feminidad y funcionalidad.";
+    }
+}
+
 // Traducción de Nuestra Historia
 const textosHistoria = {
     en: {
@@ -2775,6 +3159,113 @@ const fotosAdicionales = {
   "Keli rosita collage.png",
   "Keli rosita portrait.png",
   "Keli rosita side to side.png"
+],
+
+"Ruby Chocolate con Dorado": [
+    "Ruby collage.png",
+    "Ruby portrait.jpg",
+    "Ruby side to side.png"
+],
+
+"Mia Pelo de Res": [
+    "Mia Pelo de Res collage.png",
+    "Mia Pelo de Res portrait.jpg",
+    "Mia Pelo de Res side to side.png"
+],
+
+"Rocio Chocolate": [
+    "Rocio Chocolate collage.png",
+    "Rocio Chocolate portrait.jpg",
+    "Rocio Chocolate side to side.png"
+],
+
+"Rocio Roja": [
+    "Rocio Roja collage.png",
+    "Rocio Roja portrait.jpg",
+    "Rocio Roja side to side.png"
+],
+
+"Rocio Verde": [
+    "Rocio Verde collage.png",
+    "Rocio Verde portrait.jpg",
+    "Rocio Verde side to side.png"
+],
+
+"Damiana Gris Claro": [
+    "Damiana Gris Claro collage.png",
+    "Damiana Gris Claro portrait.jpg",
+    "Damiana Gris Claro side to side.png"
+],
+
+"Damiana Gris Oscuro": [
+    "Damiana Gris Oscuro collage.png",
+    "Damiana Gris Oscuro portrait.jpg",
+    "Damiana Gris Oscuro side to side.png"
+],
+
+"Mily Roja": [
+    "Mily Roja collage.png",
+    "Mily Roja portrait.jpg",
+    "Mily Roja side to side.png"
+],
+
+"Mily Oscura": [
+    "Mily Oscura collage.png",
+    "Mily Oscura portrait.jpg",
+    "Mily Oscura side to side.png"
+],
+
+"Cartera Dafne Azul": [
+    "Cartera Dafne Azul collage.png",
+    "Cartera Dafne Azul portrait.jpg",
+    "Cartera Dafne Azul side to side.png"
+],
+
+"Cartera Dafne Chocolate": [
+    "Cartera Dafne Chocolate collage.png",
+    "Cartera Dafne Chocolate portrait.jpg",
+    "Cartera Dafne Chocolate side to side.png"
+],
+
+"Cartera Dafne Oscura": [
+    "Cartera Dafne Oscura1 collage.png",
+    "Cartera Dafne Oscura1 portrait.jpg",
+    "Cartera Dafne Oscura1 side to side.png"
+],
+
+"Cartera Yare Cafesita": [
+    "Cartera Yare Cafesita collage.png",
+    "Cartera Yare Cafesita portrait.jpg"
+],
+
+"Cartera Yare Oscura Graso": [
+    "Cartera Yare Oscura collage.png",
+    "Cartera Yare Oscura portrait.jpg"
+],
+
+"Cartera Yare Café Claro": [
+    "Cartera Yare Cafe Claro collage.png",
+    "Cartera Yare Cafe Claro portrait.png"
+],
+
+"Cartera Yare Guinda": [
+    "Cartera Yare Guinda collage.png",
+    "Cartera Yare Guinda portrait.jpg"
+],
+
+"Cartera Nicol Roja": [
+    "Cartera Nicol Roja collage.png",
+    "Cartera Nicol Roja portrait.jpg"
+],
+
+"Cartera Nicol Aqua": [
+    "Cartera Nicol Aqua collage.png",
+    "Cartera Nicol Aqua portrait.jpg"
+],
+
+"Cartera Aranza": [
+    "Cartera Aranza collage.png",
+    "Cartera Aranza portrait.jpg"
 ],
 
 "Camila oscura": [
