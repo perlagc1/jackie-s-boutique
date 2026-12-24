@@ -1,12 +1,265 @@
 // Carrito de compras de Jackie's Boutique
 
+// ===== NEW PRODUCT COLLECTION =====
+const newProductTranslations = {
+    "unica-azul": {
+        "es": {
+            "name": "Unica Azul",
+            "description": "Cartera compacta elaborada en 100% piel genuina, en tono azul marino con grabado floral. Cuenta con espacios para tarjetas, identificación y cierre dorado.",
+            "alt": "Cartera Unica Azul de piel genuina"
+        },
+        "en": {
+            "name": "Unica Blue",
+            "description": "Compact wallet made of 100% genuine leather in a navy blue shade with floral embossing. Features card slots, an ID window and a gold-tone zipper.",
+            "alt": "Unica Blue genuine leather wallet"
+        }
+    },
+    "unica-cafe-claro": {
+        "es": {
+            "name": "Unica Cafe Claro",
+            "description": "Cartera compacta elaborada en 100% piel genuina, en tono café claro con grabado floral. Cuenta con espacios para tarjetas, identificación y cierre dorado.",
+            "alt": "Cartera Unica Cafe Claro de piel genuina"
+        },
+        "en": {
+            "name": "Unica Light Brown",
+            "description": "Compact wallet made of 100% genuine leather in a light brown shade with floral embossing. Features card slots, an ID window and a gold-tone zipper.",
+            "alt": "Unica Light Brown genuine leather wallet"
+        }
+    },
+    "unica-cafe": {
+        "es": {
+            "name": "Unica Cafe",
+            "description": "Cartera compacta elaborada en 100% piel genuina, en tono café con grabado floral. Cuenta con espacios para tarjetas, identificación y cierre dorado.",
+            "alt": "Cartera Unica Cafe de piel genuina"
+        },
+        "en": {
+            "name": "Unica Brown",
+            "description": "Compact wallet made of 100% genuine leather in a brown shade with floral embossing. Features card slots, an ID window and a gold-tone zipper.",
+            "alt": "Unica Brown genuine leather wallet"
+        }
+    },
+    "unica-gris-oscuro": {
+        "es": {
+            "name": "Unica Gris Oscuro",
+            "description": "Cartera compacta elaborada en 100% piel genuina, en tono gris oscuro con grabado floral. Cuenta con espacios para tarjetas, identificación y cierre dorado.",
+            "alt": "Cartera Unica Gris Oscuro de piel genuina"
+        },
+        "en": {
+            "name": "Unica Dark Gray",
+            "description": "Compact wallet made of 100% genuine leather in a dark gray shade with floral embossing. Features card slots, an ID window and a gold-tone zipper.",
+            "alt": "Unica Dark Gray genuine leather wallet"
+        }
+    },
+    "unica-madera": {
+        "es": {
+            "name": "Unica Madera",
+            "description": "Cartera compacta elaborada en 100% piel genuina, en tono madera con grabado floral. Cuenta con espacios para tarjetas, identificación y cierre dorado.",
+            "alt": "Cartera Unica Madera de piel genuina"
+        },
+        "en": {
+            "name": "Unica Wood Brown",
+            "description": "Compact wallet made of 100% genuine leather in a wood brown shade with floral embossing. Features card slots, an ID window and a gold-tone zipper.",
+            "alt": "Unica Wood Brown genuine leather wallet"
+        }
+    },
+    "unica-oscura": {
+        "es": {
+            "name": "Unica Oscura",
+            "description": "Cartera compacta elaborada en 100% piel genuina, en tono oscuro con textura natural. Cuenta con espacios para tarjetas, identificación y cierre dorado.",
+            "alt": "Cartera Unica Oscura de piel genuina"
+        },
+        "en": {
+            "name": "Unica Dark",
+            "description": "Compact wallet made of 100% genuine leather in a dark shade with a natural texture. Features card slots, an ID window and a gold-tone zipper.",
+            "alt": "Unica Dark genuine leather wallet"
+        }
+    },
+    "unica-roja": {
+        "es": {
+            "name": "Unica Roja",
+            "description": "Cartera compacta elaborada en 100% piel genuina, en tono rojo con grabado floral. Cuenta con espacios para tarjetas, identificación y cierre dorado.",
+            "alt": "Cartera Unica Roja de piel genuina"
+        },
+        "en": {
+            "name": "Unica Red",
+            "description": "Compact wallet made of 100% genuine leather in a red shade with floral embossing. Features card slots, an ID window and a gold-tone zipper.",
+            "alt": "Unica Red genuine leather wallet"
+        }
+    },
+    "unica-verde": {
+        "es": {
+            "name": "Unica Verde",
+            "description": "Cartera compacta elaborada en 100% piel genuina, en tono verde con grabado floral. Cuenta con espacios para tarjetas, identificación y cierre dorado.",
+            "alt": "Cartera Unica Verde de piel genuina"
+        },
+        "en": {
+            "name": "Unica Green",
+            "description": "Compact wallet made of 100% genuine leather in a green shade with floral embossing. Features card slots, an ID window and a gold-tone zipper.",
+            "alt": "Unica Green genuine leather wallet"
+        }
+    },
+    "monse-blanco-con-plata": {
+        "es": {
+            "name": "Monse Blanco con Plata",
+            "description": "Bolsa de 100% piel genuina en blanco con detalles plateados y asas oscuras. Su diseño espacioso combina elegancia y versatilidad.",
+            "alt": "Monse Blanco con Plata de piel genuina"
+        },
+        "en": {
+            "name": "Monse White and Silver",
+            "description": "100% genuine leather handbag in white with silver-tone details and dark handles. Its roomy design combines elegance and versatility.",
+            "alt": "Monse White and Silver, genuine leather"
+        }
+    },
+    "damiana-gris": {
+        "es": {
+            "name": "Damiana Gris",
+            "description": "Bolsa de 100% piel genuina en tono gris, con asas y un diseño elegante y versátil para el uso diario.",
+            "alt": "Damiana Gris de piel genuina"
+        },
+        "en": {
+            "name": "Damiana Gray",
+            "description": "100% genuine leather handbag in gray, with handles and an elegant, versatile design for everyday use.",
+            "alt": "Damiana Gray, genuine leather"
+        }
+    },
+    "lesly-chocolate": {
+        "es": {
+            "name": "Lesly Chocolate",
+            "description": "Bolsa de 100% piel genuina en tono chocolate, con asas y una silueta suave y elegante.",
+            "alt": "Lesly Chocolate de piel genuina"
+        },
+        "en": {
+            "name": "Lesly Chocolate",
+            "description": "100% genuine leather handbag in a chocolate brown shade, with handles and a soft, elegant silhouette.",
+            "alt": "Lesly Chocolate, genuine leather"
+        }
+    },
+    "lesly-beige": {
+        "es": {
+            "name": "Lesly Beige",
+            "description": "Bolsa de 100% piel genuina en tono beige, con asas y una silueta suave y elegante.",
+            "alt": "Lesly Beige de piel genuina"
+        },
+        "en": {
+            "name": "Lesly Beige",
+            "description": "100% genuine leather handbag in beige, with handles and a soft, elegant silhouette.",
+            "alt": "Lesly Beige, genuine leather"
+        }
+    },
+    "luz-verde-olivo": {
+        "es": {
+            "name": "Luz Verde Olivo",
+            "description": "Bolsa de 100% piel genuina en verde olivo, con grabado floral, asa café, herrajes dorados y borla decorativa.",
+            "alt": "Luz Verde Olivo de piel genuina"
+        },
+        "en": {
+            "name": "Luz Olive Green",
+            "description": "100% genuine leather handbag in olive green with floral embossing, a brown handle, gold-tone hardware and a decorative tassel.",
+            "alt": "Luz Olive Green, genuine leather"
+        }
+    },
+    "luz-ladrillo": {
+        "es": {
+            "name": "Luz Ladrillo",
+            "description": "Bolsa de 100% piel genuina en tono ladrillo, con grabado floral y un diseño compacto y elegante.",
+            "alt": "Luz Ladrillo de piel genuina"
+        },
+        "en": {
+            "name": "Luz Brick Red",
+            "description": "100% genuine leather handbag in a brick shade with floral embossing and a compact, elegant design.",
+            "alt": "Luz Brick Red, genuine leather"
+        }
+    },
+    "dalia-fuchsia": {
+        "es": {
+            "name": "Dalia Fuchsia",
+            "description": "Bolsa de 100% piel genuina en tono fuchsia, con asas y un diseño moderno que aporta un toque vibrante.",
+            "alt": "Dalia Fuchsia de piel genuina"
+        },
+        "en": {
+            "name": "Dalia Fuchsia",
+            "description": "100% genuine leather handbag in fuchsia, with handles and a modern design that adds a vibrant touch.",
+            "alt": "Dalia Fuchsia, genuine leather"
+        }
+    },
+    "esme-rosita": {
+        "es": {
+            "name": "Esme Rosita",
+            "description": "Bolsa de 100% piel genuina en tono rosita, con silueta curva y asa corta. Un estilo delicado y versátil.",
+            "alt": "Esme Rosita de piel genuina"
+        },
+        "en": {
+            "name": "Esme Pink",
+            "description": "100% genuine leather handbag in a soft pink shade with a curved silhouette and short handle. A delicate, versatile style.",
+            "alt": "Esme Pink, genuine leather"
+        }
+    },
+    "cartera-dafne-guinda": {
+        "es": {
+            "name": "Cartera Dafne Guinda",
+            "description": "Cartera de 100% piel genuina en tono guinda, con grabado floral, asa corta, cierres dorados y espacios para tarjetas.",
+            "alt": "Cartera Dafne Guinda de piel genuina"
+        },
+        "en": {
+            "name": "Dafne Burgundy Wallet",
+            "description": "100% genuine leather wallet in burgundy with floral embossing, a short handle, gold-tone zippers and card slots.",
+            "alt": "Dafne Burgundy Wallet, genuine leather"
+        }
+    },
+    "cartera-nicol-aqua-pelo": {
+        "es": {
+            "name": "Cartera Nicol Aqua Pelo",
+            "description": "Cartera de 100% piel genuina en tono aqua con pelo de res y detalles dorados. Su diseño combina elegancia y funcionalidad.",
+            "alt": "Cartera Nicol Aqua Pelo de piel genuina"
+        },
+        "en": {
+            "name": "Nicol Aqua Hair-on Leather Wallet",
+            "description": "100% genuine leather wallet in aqua with hair-on cowhide and gold-tone details. Its design combines elegance and functionality.",
+            "alt": "Nicol Aqua Hair-on Leather Wallet, genuine leather"
+        }
+    },
+    "cartera-nicol-roja-flother": {
+        "es": {
+            "name": "Cartera Nicol Roja Flother",
+            "description": "Cartera de 100% piel genuina flother en tono rojo, con textura granulada y broche dorado.",
+            "alt": "Cartera Nicol Roja Flother de piel genuina"
+        },
+        "en": {
+            "name": "Nicol Red Pebbled Leather Wallet",
+            "description": "100% genuine pebbled leather wallet in red with a textured finish and gold-tone clasp.",
+            "alt": "Nicol Red Pebbled Leather Wallet, genuine leather"
+        }
+    },
+    "cartera-nicol-blanca-pelo": {
+        "es": {
+            "name": "Cartera Nicol Blanca Pelo",
+            "description": "Cartera de 100% piel genuina en tono blanco con pelo de res y detalles dorados. Un diseño distintivo y funcional.",
+            "alt": "Cartera Nicol Blanca Pelo de piel genuina"
+        },
+        "en": {
+            "name": "Nicol White Hair-on Leather Wallet",
+            "description": "100% genuine leather wallet in white with hair-on cowhide and gold-tone details. A distinctive, functional design.",
+            "alt": "Nicol White Hair-on Leather Wallet, genuine leather"
+        }
+    }
+};
+
+function nombreVisibleProductoNuevo(nombre, idioma = idiomaActual) {
+    const item = Object.values(newProductTranslations).find(product => product.es.name === nombre);
+    return item?.[idioma]?.name || nombre;
+}
+
 let carrito = [];
 let metodoPagoSeleccionado = "";
 const productosAgotados = [
     "Arely",
     "Sofi",
     "Arely Azul Marino",
-    "Cloe Ladrillo"
+    "Cloe Ladrillo",
+    // Reserved for Texas; unavailable until released.
+    "Unica Cafe Claro",
+    "Unica Cafe",
+    "Unica Madera"
 ];
 
 // ===== SHARING BLESSINGS PROMOTION - 10% OFF =====
@@ -88,8 +341,8 @@ function agregarAlCarrito(nombre, precio) {
     if (productosAgotados.includes(nombre)) {
         mostrarNotificacion(
     idiomaActual === "en"
-        ? "⚠ " + nombre + " is sold out."
-        : "⚠ " + nombre + " está agotado."
+        ? "⚠ " + nombreVisibleProductoNuevo(nombre) + " is sold out."
+        : "⚠ " + nombreVisibleProductoNuevo(nombre) + " está agotado."
 );
         return;
     }
@@ -101,8 +354,8 @@ function agregarAlCarrito(nombre, precio) {
     if (productoExiste) {
         mostrarNotificacion(
     idiomaActual === "en"
-        ? "⚠ " + nombre + " is already in your cart."
-        : "⚠ " + nombre + " ya está en tu carrito."
+        ? "⚠ " + nombreVisibleProductoNuevo(nombre) + " is already in your cart."
+        : "⚠ " + nombreVisibleProductoNuevo(nombre) + " ya está en tu carrito."
 );
         return;
     }
@@ -115,8 +368,8 @@ function agregarAlCarrito(nombre, precio) {
 
     mostrarNotificacion(
     idiomaActual === "en"
-        ? "✓ " + nombre + " was added to your cart."
-        : "✓ " + nombre + " fue agregada a tu carrito."
+        ? "✓ " + nombreVisibleProductoNuevo(nombre) + " was added to your cart."
+        : "✓ " + nombreVisibleProductoNuevo(nombre) + " fue agregada a tu carrito."
 );
 
     console.log("Producto agregado:", nombre);
@@ -159,7 +412,7 @@ function actualizarCarrito() {
    carrito.forEach(producto => {
     const item = document.createElement("li");
 
-    item.textContent = producto.nombre + " — $" + calcularPrecioPromocion(producto.precio).toFixed(2) + " ";
+    item.textContent = nombreVisibleProductoNuevo(producto.nombre) + " — $" + calcularPrecioPromocion(producto.precio).toFixed(2) + " ";
       const botonQuitar = document.createElement("button");
     
 botonQuitar.textContent = idiomaActual === "en" ? "Remove" : "Quitar";
@@ -592,6 +845,17 @@ mostrarBannerPromocion();
 
     // Cambiar idioma del documento
     document.documentElement.lang = idioma;
+
+    // Translate new product cards without changing stable cart identifiers.
+    document.querySelectorAll("[data-unica], [data-new-product]").forEach(articulo => {
+        const key = articulo.dataset.unica || articulo.dataset.newProduct;
+        const translation = newProductTranslations[key]?.[idioma];
+        if (!translation) return;
+        articulo.querySelector("h3").textContent = translation.name;
+        articulo.querySelector("p").textContent = translation.description;
+        articulo.querySelector("img").alt = translation.alt;
+    });
+
     
     // Translate Our Blessings section
     const bendicionesTitulo = document.getElementById("bendiciones-titulo");
@@ -2691,6 +2955,19 @@ document.addEventListener("DOMContentLoaded", function() {
 
 /* GALERÍAS — independientes del carrito y de los pagos */
 const fotosAdicionales = {
+    "Monse Blanco con Plata": ["Monse Blanco con Plata collage.png", "Monse Blanco con Plata portrait.jpg", "Monse Blanco con Plata side to side.png"],
+    "Damiana Gris": ["Damiana Gris collage.png", "Damiana Gris portrait.jpg", "Damiana Gris side to side.png"],
+    "Lesly Chocolate": ["Lesly Chocolate collage.png", "Lesly Chocolate portrait.jpg", "Lesly Chocolate side to side.png"],
+    "Lesly Beige": ["Lesly Beige collage.png", "Lesly Beige portrait.jpg", "Lesly Beige side to side.png"],
+    "Luz Verde Olivo": ["Luz Verde Olivo collage.png", "Luz Verde Olivo portrait.jpg", "Luz Verde Olivo side to side.png"],
+    "Luz Ladrillo": ["Luz Ladrillo collage.png", "Luz Ladrillo portrait.jpg", "Luz Ladrillo side to side.png"],
+    "Dalia Fuchsia": ["Dalia collage.png", "Dalia portrait.jpg", "Dalia side to side.png"],
+    "Esme Rosita": ["Esme Rosita collage.png", "Esme Rosita portrait.jpg", "Esme Rosita side to side.png"],
+    "Cartera Dafne Guinda": ["Cartera Dafne Guinda collage.png", "Cartera Dafne Guinda portrait.jpg", "Cartera Dafne Guinda side to side.png"],
+    "Cartera Nicol Aqua Pelo": ["Cartera Nicol Aqua Pelo collage.png", "Cartera Nicol Aqua Pelo portrait.jpg"],
+    "Cartera Nicol Roja Flother": ["Cartera Nicol Rojo Flother collage.png", "Cartera Nicol Rojo Flother portrait.jpg"],
+    "Cartera Nicol Blanca Pelo": ["Cartera Nicol Blanca Pelo collage.png", "Cartera Nicol Blanca Pelo portrait.jpg"],
+
 
   
 
@@ -3312,9 +3589,9 @@ function abrirGaleria(boton) {
     panel.className = "galeria-panel";
     panel.setAttribute("role", "dialog");
     panel.setAttribute("aria-modal", "true");
-    panel.setAttribute("aria-label", nombre);
+    panel.setAttribute("aria-label", nombreVisibleProductoNuevo(nombre));
     const titulo = document.createElement("h2");
-    titulo.textContent = nombre;
+    titulo.textContent = nombreVisibleProductoNuevo(nombre);
     const cerrar = document.createElement("button");
     cerrar.className = "galeria-cerrar";
     cerrar.type = "button";
@@ -3337,7 +3614,7 @@ function abrirGaleria(boton) {
 
     function actualizarFoto() {
         imagen.src = fotos[indice];
-        imagen.alt = nombre + " — " + (indice + 1) + "/" + fotos.length;
+        imagen.alt = nombreVisibleProductoNuevo(nombre) + " — " + (indice + 1) + "/" + fotos.length;
         contador.textContent = (indice + 1) + " / " + fotos.length;
     }
     function cerrarGaleria() {
