@@ -262,12 +262,12 @@ const productosAgotados = [
     "Unica Madera"
 ];
 
-// ===== SHARING BLESSINGS PROMOTION - 10% OFF =====
+// ===== CHRISTMAS EVE PROMOTION - 10% OFF =====
 
 const descuentoPromocion = 0.10;
 
-const inicioPromocion = new Date("2026-12-13T00:00:00-06:00");
-const finPromocion = new Date("2026-12-15T00:00:00-06:00");
+const inicioPromocion = new Date("2026-12-24T00:00:00-06:00");
+const finPromocion = new Date("2026-12-25T00:00:00-06:00");
 function promocionActiva() {
     const ahora = new Date();
 
@@ -3682,29 +3682,35 @@ setInterval(function () {
     banner.hidden = !promocionActiva();
 
     const ingles = idiomaActual === "en";
+    const promoImage = banner.querySelector("img");
+    if (promoImage) {
+        promoImage.alt = ingles
+            ? "Jackie's Boutique Christmas Eve promotion: 10% off"
+            : "Promoción navideña de Jackie's Boutique: 10% de descuento";
+    }
 
     document.getElementById("promocion-titulo").textContent =
         ingles
-            ? "🌹 Sharing Blessings 🌹"
-            : "🌹 Compartiendo Bendiciones 🌹";
+            ? "🎄 Last-Minute Christmas Sale 🎄"
+            : "🎄 ¡Venta navideña de último momento! 🎄";
 
     document.getElementById("promocion-descuento").textContent =
         ingles ? "OFF" : "DE DESCUENTO";
 
     document.getElementById("promocion-fechas").textContent =
         ingles
-            ? "UNTIL DECEMBER 14 AT 11:59 PM CST"
-            : "HASTA EL 14 DE DICIEMBRE A LAS 11:59 PM CST";
+            ? "TODAY ONLY, DECEMBER 24 UNTIL 11:59 PM CST"
+            : "SOLO HOY, 24 DE DICIEMBRE HASTA LAS 11:59 PM CST";
 
     document.getElementById("promocion-mensaje").textContent =
         ingles
-            ? "In gratitude to Our Lady of Guadalupe for so many blessings received, I want to share a little of that joy with you."
-            : "En agradecimiento a mi hermosa Madrecita de Guadalupe por tantas bendiciones recibidas, quiero compartir un poquito de esa alegría con ustedes.";
+            ? "Find that special last-minute Christmas gift."
+            : "Encuentra ese regalo especial de último momento.";
 
     document.getElementById("promocion-condiciones").textContent =
         ingles
-            ? "Valid on available handbags, new purchases and new layaways. Excludes previous layaways, taxes and shipping. Cannot be combined with other promotions. While supplies last."
-            : "Válido en bolsas disponibles, compras y nuevos apartados. No aplica a apartados anteriores, impuestos ni envío. No acumulable con otras promociones. Hasta agotar existencias.";
+            ? "Valid on available handbags and wallets. Excludes previous layaways, taxes and shipping. Cannot be combined with other promotions. While supplies last."
+            : "Válido en bolsas y carteras disponibles. No aplica a apartados anteriores, impuestos ni envío. No acumulable con otras promociones. Hasta agotar existencias.";
 }
 
 mostrarBannerPromocion();
